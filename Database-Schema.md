@@ -1,0 +1,1 @@
+[](https://raw.githubusercontent.com/tristan-88/React-Redux-Project-Quora-Clone/main/frontend/public/project-items/Mgt-Cards%20Channel%20Schema.png)
