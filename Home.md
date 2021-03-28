@@ -5,7 +5,7 @@
 
 [User Stories]()
 
-[Database Schema]()
+[Database Schema](https://github.com/tristan-88/React-Redux-Project-Quora-Clone/wiki/Database-Schema)
 
 [Frontend Routes]()
 
