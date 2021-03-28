@@ -1,4 +1,4 @@
-## Welcome to the Mgt-cards Channel wiki!
+## Welcome to the Mgt-Cards Channel wiki!
 
 ***
 [MVP Feature-List]()
