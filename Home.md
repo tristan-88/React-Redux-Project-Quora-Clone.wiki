@@ -3,7 +3,7 @@
 ***
 [MVP Feature-List]()
 
-[User Stories]()
+[User Stories](https://github.com/tristan-88/React-Redux-Project-Quora-Clone/wiki/User-Stories)
 
 [Database Schema](https://github.com/tristan-88/React-Redux-Project-Quora-Clone/wiki/Database-Schema)
 
