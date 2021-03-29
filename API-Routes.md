@@ -1,4 +1,7 @@
-## Auth Middlewares
+# **API DOCUMENTATION** - Routes and Functionality
+***
+
+## `Auth Middlewares`
 
 ### `/api/set-token-cookie`
 * Sets cookies for auth for user has valid login data and user who signed up.
