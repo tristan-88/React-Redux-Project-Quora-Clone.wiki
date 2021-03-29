@@ -59,3 +59,9 @@
     * When I'm on the `/mgtcards/id` page:
          * I can click "Delete" to permanently delete a Comment that I have posted.
               * So that when I realize I shouldn't have publicly said something or think it has lost its relevancy, I can easily remove it.
+
+# Searching a Mgt-Card.
+ * As a logged in or logged out user, I want the ability to search for a specific Mgt-Card.
+    * When I'm on any page:
+         * I can search using the NavBar.
+              * So that I can find specific Mgt-Card.
