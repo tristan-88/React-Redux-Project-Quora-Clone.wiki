@@ -1,7 +1,7 @@
 ## Welcome to the Mgt-Cards Channel wiki!
 
 ***
-[MVP Feature-List]()
+[MVP Feature-List](https://github.com/tristan-88/React-Redux-Project-Quora-Clone/wiki/MVP-Feature-List)
 
 [User Stories](https://github.com/tristan-88/React-Redux-Project-Quora-Clone/wiki/User-Stories)
 
