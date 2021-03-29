@@ -36,39 +36,39 @@
 ## `/api/mgt-cards/:id`
 
 ### `GET`
-* mgtCard page to view.
+* To view a `mgtCard` page.
 
 ***
 
 ## `/api/mgt-cards/:id/comment`
 
 ### `POST`
-* Create a new comment on a mgtCard page.
+* Create a new comment on a `mgtCard` page.
 
 ## `/api/mgt-cards/:id/comment/:id`
 
 ### `PUT`
-* Update a comment made on that particular mgtCard page.
+* Update a `comment` made on that particular mgtCard page.
 
 ### `DELETE`
-* Delete a comment  by that user.
+* Delete a `comment` by that user.
 
 ***
 
 ## `/api/mgt-cards/:id/comment/:id/answercomment`
 
 ### `POST`
-* Post a new answerComment on a comment.
+* Post a new `answerComment` on a `comment`.
 
 ***
 
 ## `/api/mgt-cards/:id/comment/:id/answercomment/:id`
 
 ### `PUT`
-* Updated an answerComment made by that user.
+* Updated an `answerComment` made by that user.
 
 ### `DELETE`
-* Delete an answerComment made by that user.
+* Delete an `answerComment` made by that user.
 
 
 
