@@ -1,4 +1,4 @@
-# **API DOCUMENTATION** - Routes and Functionality
+# **API Documentation** - Routes and Functionality
 ***
 
 ## `Auth Middlewares`
