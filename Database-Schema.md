@@ -1,4 +1,4 @@
-![Schema-img](https://github.com/tristan-88/React-Redux-Project-Quora-Clone/blob/main/frontend/public/project-items/Mgt-Cards%20Channel%20Schema.png?raw=true)
+![Schema-img](https://raw.githubusercontent.com/tristan-88/React-Redux-Project-Quora-Clone/main/frontend/src/project-items/Mgt-Cards%20Channel%20Schema.png)
 
 
 ***
@@ -21,11 +21,9 @@ Column Name | Data Type | Details
 cardName | text | not null
 cardImg | URL | not null
 cardSet | text | not null
-commentId | int | not null, foreign key
 createdAt | timestamp | not null
 updatedAt | timestamp| not null
 
-* `commentId` references `comments` table
 
 ## `comments`
 Column Name | Data Type | Details
